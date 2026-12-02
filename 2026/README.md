@@ -1,13 +1,13 @@
 # Advent of Code 2026
 
-[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2026) · **2 / 24** stars
+[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2026) · **4 / 24** stars
 
-`★···· ····· ··`
+`★★··· ····· ··`
 
 | Day | Puzzle | Part 1 | Part 2 | Notes |
 |:-:|---|:-:|:-:|---|
 | 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [★](Day01/Part1.ts) | [★](Day01/Part2.ts) |  |
-| 2 | [Day 2](https://adventofcode.com/2026/day/2) | · | · |  |
+| 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [★](Day02/Part1.ts) | [★](Day02/Part2.ts) |  |
 | 3 | [Day 3](https://adventofcode.com/2026/day/3) | · | · |  |
 | 4 | [Day 4](https://adventofcode.com/2026/day/4) | · | · |  |
 | 5 | [Day 5](https://adventofcode.com/2026/day/5) | · | · |  |
