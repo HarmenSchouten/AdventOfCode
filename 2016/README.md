@@ -1,8 +1,8 @@
 # Advent of Code 2016
 
-[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2016) · **14 / 50** stars
+[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2016) · **16 / 50** stars
 
-`★★★★★ ★★··· ····· ····· ·····`
+`★★★★★ ★★★·· ····· ····· ·····`
 
 | Day | Puzzle | Part 1 | Part 2 | Notes |
 |:-:|---|:-:|:-:|---|
@@ -13,7 +13,7 @@
 | 5 | [How About a Nice Game of Chess?](https://adventofcode.com/2016/day/5) | [★](Day05/Part1.ts) | [★](Day05/Part2.ts) |  |
 | 6 | [Signals and Noise](https://adventofcode.com/2016/day/6) | [★](Day06/Part1.ts) | [★](Day06/Part2.ts) |  |
 | 7 | [Internet Protocol Version 7](https://adventofcode.com/2016/day/7) | [★](Day07/Part1.ts) | [★](Day07/Part2.ts) |  |
-| 8 | [Day 8](https://adventofcode.com/2016/day/8) | · | · |  |
+| 8 | [Two-Factor Authentication](https://adventofcode.com/2016/day/8) | [★](Day08/Part1.ts) | [★](Day08/Part2.ts) |  |
 | 9 | [Day 9](https://adventofcode.com/2016/day/9) | · | · |  |
 | 10 | [Day 10](https://adventofcode.com/2016/day/10) | · | · |  |
 | 11 | [Day 11](https://adventofcode.com/2016/day/11) | · | · |  |
