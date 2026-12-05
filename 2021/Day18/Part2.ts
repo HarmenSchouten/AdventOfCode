@@ -62,8 +62,8 @@ const resolve = (a: Snailfish, b: Snailfish) => {
 let maxMagnitude = 0
 for (let i = 0; i < fishes.length; i++)
 for (let j = 0; j < fishes.length; j++) {
+    if (i === j) continue
     maxMagnitude = Math.max(resolve(fishes[i], fishes[j]), maxMagnitude)
-    maxMagnitude = Math.max(resolve(fishes[j], fishes[i]), maxMagnitude)
 }
 
 console.log(maxMagnitude)
