@@ -1,8 +1,8 @@
 # Advent of Code 2021
 
-[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2021) · **37 / 50** stars
+[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2021) · **38 / 50** stars
 
-`★★★★★ ★★★★★ ★★★★★ ★★☆★· ·····`
+`★★★★★ ★★★★★ ★★★★★ ★★★★· ·····`
 
 | Day | Puzzle | Part 1 | Part 2 | Notes |
 |:-:|---|:-:|:-:|---|
@@ -23,7 +23,7 @@
 | 15 | [Chiton](https://adventofcode.com/2021/day/15) | [★](Day15/Part1.ts) | [★](Day15/Part2.ts) |  |
 | 16 | [Packet Decoder](https://adventofcode.com/2021/day/16) | [★](Day16/Part1.ts) | [★](Day16/Part2.ts) |  |
 | 17 | [Trick Shot](https://adventofcode.com/2021/day/17) | [★](Day17/Part1.ts) | [★](Day17/Part2.ts) |  |
-| 18 | [Snailfish](https://adventofcode.com/2021/day/18) | [★](Day18/Part1.ts) | · |  |
+| 18 | [Snailfish](https://adventofcode.com/2021/day/18) | [★](Day18/Part1.ts) | [★](Day18/Part2.ts) |  |
 | 19 | [Beacon Scanner](https://adventofcode.com/2021/day/19) | [★](Day19/Part1.ts) | [★](Day19/Part2.ts) |  |
 | 20 | [Day 20](https://adventofcode.com/2021/day/20) | · | · |  |
 | 21 | [Day 21](https://adventofcode.com/2021/day/21) | · | · |  |
