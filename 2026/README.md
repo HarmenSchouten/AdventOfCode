@@ -1,8 +1,8 @@
 # Advent of Code 2026
 
-[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2026) · **10 / 24** stars
+[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2026) · **12 / 24** stars
 
-`★★★★★ ····· ··`
+`★★★★★ ★···· ··`
 
 | Day | Puzzle | Part 1 | Part 2 | Notes |
 |:-:|---|:-:|:-:|---|
@@ -11,7 +11,7 @@
 | 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [★](Day03/Part1.ts) | [★](Day03/Part2.ts) |  |
 | 4 | [Perilous Pier](https://adventofcode.com/2026/day/4) | [★](Day04/Part1.ts) | [★](Day04/Part2.ts) |  |
 | 5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | [★](Day05/Part1.ts) | [★](Day05/Part2.ts) |  |
-| 6 | [Day 6](https://adventofcode.com/2026/day/6) | · | · |  |
+| 6 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | [★](Day06/Part1.ts) | [★](Day06/Part2.ts) |  |
 | 7 | [Day 7](https://adventofcode.com/2026/day/7) | · | · |  |
 | 8 | [Day 8](https://adventofcode.com/2026/day/8) | · | · |  |
 | 9 | [Day 9](https://adventofcode.com/2026/day/9) | · | · |  |
