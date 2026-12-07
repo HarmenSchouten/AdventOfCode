@@ -27,7 +27,6 @@ const toEquation = (rule: Rule): Equation => {
     return { coef: new Map([[rule.key, 1], [rule.a, -0.5], [rule.b, -0.5]]), rhs: [0, 0] }
 }
 
-// eq -= factor * other
 const subtract = (eq: Equation, other: Equation, factor: number) => {
     for (const [name, c] of other.coef) {
         const v = (eq.coef.get(name) ?? 0) - factor * c
@@ -37,8 +36,6 @@ const subtract = (eq: Equation, other: Equation, factor: number) => {
     eq.rhs = [eq.rhs[0] - factor * other.rhs[0], eq.rhs[1] - factor * other.rhs[1]]
 }
 
-// Gauss-Jordan: each pivot equation has coefficient 1 on its own name and contains no other pivot's name.
-// A name is solved exactly when its pivot equation has nothing left but itself.
 const pivots = new Map<string, Equation>()
 for (const eq of rules.map(toEquation)) {
     for (const [name, p] of pivots) {
@@ -46,7 +43,7 @@ for (const eq of rules.map(toEquation)) {
         if (c) subtract(eq, p, c)
     }
     const [name, c] = eq.coef.entries().next().value ?? []
-    if (name === undefined || c === undefined) continue // redundant equation
+    if (name === undefined || c === undefined) continue
     for (const [n, v] of eq.coef) eq.coef.set(n, v / c)
     eq.rhs = [eq.rhs[0] / c, eq.rhs[1] / c]
     for (const pivot of pivots.values()) {
