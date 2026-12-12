@@ -1,8 +1,8 @@
 # Advent of Code 2026
 
-[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2026) · **16 / 24** stars
+[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2026) · **18 / 24** stars
 
-`★★★★★ ★★★·· ··`
+`★★★★★ ★★★★· ··`
 
 | Day | Puzzle | Part 1 | Part 2 | Notes |
 |:-:|---|:-:|:-:|---|
@@ -14,7 +14,7 @@
 | 6 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | [★](Day06/Part1.ts) | [★](Day06/Part2.ts) |  |
 | 7 | [Lava Flows](https://adventofcode.com/2026/day/7) | [★](Day07/Part1.ts) | [★](Day07/Part2.ts) |  |
 | 8 | [Word Pass](https://adventofcode.com/2026/day/8) | [★](Day08/Part1.ts) | [★](Day08/Part2.ts) |  |
-| 9 | [Day 9](https://adventofcode.com/2026/day/9) | · | · |  |
+| 9 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | [★](Day09/Part1.ts) | [★](Day09/Part2.ts) |  |
 | 10 | [Day 10](https://adventofcode.com/2026/day/10) | · | · |  |
 | 11 | [Day 11](https://adventofcode.com/2026/day/11) | · | · |  |
 | 12 | [Day 12](https://adventofcode.com/2026/day/12) | · | · |  |
