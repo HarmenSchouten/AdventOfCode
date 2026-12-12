@@ -1,8 +1,8 @@
 # Advent of Code 2026
 
-[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2026) · **18 / 24** stars
+[← All years](../README.md) · [Puzzles on adventofcode.com](https://adventofcode.com/2026) · **24 / 24** stars
 
-`★★★★★ ★★★★· ··`
+`★★★★★ ★★★★★ ★★`
 
 | Day | Puzzle | Part 1 | Part 2 | Notes |
 |:-:|---|:-:|:-:|---|
@@ -15,9 +15,9 @@
 | 7 | [Lava Flows](https://adventofcode.com/2026/day/7) | [★](Day07/Part1.ts) | [★](Day07/Part2.ts) |  |
 | 8 | [Word Pass](https://adventofcode.com/2026/day/8) | [★](Day08/Part1.ts) | [★](Day08/Part2.ts) |  |
 | 9 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | [★](Day09/Part1.ts) | [★](Day09/Part2.ts) |  |
-| 10 | [Day 10](https://adventofcode.com/2026/day/10) | · | · |  |
-| 11 | [Day 11](https://adventofcode.com/2026/day/11) | · | · |  |
-| 12 | [Day 12](https://adventofcode.com/2026/day/12) | · | · |  |
+| 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | [★](Day10/Part1.ts) | [★](Day10/Part2.ts) |  |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | [★](Day11/Part1.ts) | [★](Day11/Part2.ts) |  |
+| 12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | [★](Day12/Part1.ts) | ★ | Second star earned by finishing every other puzzle |
 
 ★ links to the solution · `·` not solved yet · day 12 has a single puzzle; its second star is awarded once every other star is earned
 
